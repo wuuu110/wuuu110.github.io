@@ -41,6 +41,18 @@ _Sep. 2016 – Jul. 2020_
 ======
 ★ equal contributions, **†** corresponding authors
 ## Conference Proceedings
+
+
+
+- <span style="
+  background-color: #e0e0e0;
+  color: #333;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-weight: 600;
+">AAAI 2027</span> **X.Wu**, J. Chen, Y. Li, L. Wen, C. Wu, Y. Li, Y. Xiao, C. Miao, Y. Zhou, D. Wang, “WeCon: An Efficient Weight-Conditioned Neural Solver for Multi-Objective Combinatorial Optimization Problems.” [paper](https://arxiv.org/abs/2605.22876) [code](https://github.com/wuuu110/WeCon)
+
 - <span style="
   background-color: #e0e0e0;
   color: #333;
@@ -131,7 +143,6 @@ _Sep. 2016 – Jul. 2020_
 
 ## Pre-prints
 
-- **X.Wu**, J. Chen, Y. Li, L. Wen, C. Wu, Y. Li, Y. Xiao, C. Miao, Y. Zhou, D. Wang, “WeCon: An Efficient Weight-Conditioned Neural Solver for Multi-Objective Combinatorial Optimization Problems,” *arXiv* 2605.22876, 2026. [paper](https://arxiv.org/abs/2605.22876) [code](https://github.com/wuuu110/WeCon)
 
 
 💼 Services
