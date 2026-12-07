@@ -51,6 +51,17 @@ _Sep. 2016 – Jul. 2020_
   border-radius: 4px;
   font-size: 0.9em;
   font-weight: 600;
+">AAAI 2027</span> M. Fan, Y. Xiao, **X.Wu†**, Y. Li, Y. Zhou†, D. Wang, “ULAS: A Universal and Lossless Framework for Accelerating Autoregressive Vehicle Routing Problem Solvers.” [paper](.) [code](.)
+
+
+
+- <span style="
+  background-color: #e0e0e0;
+  color: #333;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-weight: 600;
 ">AAAI 2027</span> **X.Wu**, J. Chen, Y. Li, L. Wen, C. Wu, Y. Li, Y. Xiao, C. Miao, Y. Zhou, D. Wang, “WeCon: An Efficient Weight-Conditioned Neural Solver for Multi-Objective Combinatorial Optimization Problems.” [paper](https://arxiv.org/abs/2605.22876) [code](https://github.com/wuuu110/WeCon)
 
 - <span style="
