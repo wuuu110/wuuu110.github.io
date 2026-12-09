@@ -43,6 +43,15 @@ _Sep. 2016 – Jul. 2020_
 ## Conference Proceedings
 
 
+- <span style="
+  background-color: #e0e0e0;
+  color: #333;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-weight: 600;
+">AAAI 2027</span> **X.Wu**, J. Chen, Y. Li, L. Wen, C. Wu, Y. Li, Y. Xiao, C. Miao, Y. Zhou, D. Wang, “WeCon: An Efficient Weight-Conditioned Neural Solver for Multi-Objective Combinatorial Optimization Problems.” [paper](https://arxiv.org/abs/2605.22876) [code](https://github.com/wuuu110/WeCon)
+
 
 - <span style="
   background-color: #e0e0e0;
@@ -54,16 +63,6 @@ _Sep. 2016 – Jul. 2020_
 ">AAAI 2027</span> M. Fan, Y. Xiao, **X.Wu†**, Y. Li, Y. Zhou†, D. Wang, “ULAS: A Universal and Lossless Framework for Accelerating Autoregressive Vehicle Routing Problem Solvers.” [paper](.) [code](.)
 
 
-
-- <span style="
-  background-color: #e0e0e0;
-  color: #333;
-  padding: 2px 6px;
-  border-radius: 4px;
-  font-size: 0.9em;
-  font-weight: 600;
-">AAAI 2027</span> **X.Wu**, J. Chen, Y. Li, L. Wen, C. Wu, Y. Li, Y. Xiao, C. Miao, Y. Zhou, D. Wang, “WeCon: An Efficient Weight-Conditioned Neural Solver for Multi-Objective Combinatorial Optimization Problems.” [paper](https://arxiv.org/abs/2605.22876) [code](https://github.com/wuuu110/WeCon)
-
 - <span style="
   background-color: #e0e0e0;
   color: #333;
@@ -72,6 +71,7 @@ _Sep. 2016 – Jul. 2020_
   font-size: 0.9em;
   font-weight: 600;
 ">ICML 2026</span> Z. Shang, X. Han, L. Wang, W. Du, P. Zhao, Y. Li, Y. Xiao†, **X. Wu†**, Y. Zhou†, “SpaEF: Spatially Resolved Transcriptomics Data Element-Wise Denoising Framework Powered by Large Models.” [paper](https://icml.cc/virtual/2026/poster/64156) [code](https://github.com/Zekuan-Shang/SpaEF)
+
 - <span style="
   background-color: #e0e0e0;
   color: #333;
@@ -80,6 +80,7 @@ _Sep. 2016 – Jul. 2020_
   font-size: 0.9em;
   font-weight: 600;
 ">KDD 2025</span> **X. Wu**, D. Wang, C. Wu, L. Wen, C. Miao, Y. Xiao, Y. Zhou, “Efficient Heuristics Generation for Solving Combinatorial Optimization Problems Using Large Language Models.” [paper](https://arxiv.org/abs/2505.12627) [code](https://github.com/wuuu110/Hercules)
+
 - <span style="
   background-color: #e0e0e0;
   color: #333;
@@ -110,30 +111,7 @@ _Sep. 2016 – Jul. 2020_
   font-size: 0.9em;
   font-weight: 600;
 ">ESWA</span> **X. Wu**, D. Wang, C. Wu, K. Qi, C. Miao, Y. Xiao, J. Zhang, Y. Zhou, “Efficient Neural Combinatorial Optimization Solver for the Min-max Heterogeneous Capacitated Vehicle Routing Problem,” 2026. [paper](https://arxiv.org/abs/2507.21386) [code](https://github.com/wuuu110/echo)
-- <span style="
-  background-color: #e0e0e0;
-  color: #333;
-  padding: 2px 6px;
-  border-radius: 4px;
-  font-size: 0.9em;
-  font-weight: 600;
-">TEVC</span> **X. Wu**, D. Wang, H. Chen, L. Yan, Y. Xiao, C. Miao, H. Ge, D. Xu, Y. Liang, K. Wang, C. Wu, Y. Zhou, “Neural Architecture Search for Text Classification with Limited Computing Resources using Efficient Cartesian Genetic Programming,” 2024. [paper](https://ieeexplore.ieee.org/abstract/document/10373942/) [code](https://github.com/wuuu110/ECGP)
-- <span style="
-  background-color: #e0e0e0;
-  color: #333;
-  padding: 2px 6px;
-  border-radius: 4px;
-  font-size: 0.9em;
-  font-weight: 600;
-">SWEVO</span> **X. Wu★**, J. Han★, D. Wang, P. Gao, Q. Cui, L. Chen, Y. Liang, H. Huang, H. P. Lee, C. Miao, Y. Zhou, C. Wu, “Incorporating Surprisingly Popular Algorithm and Euclidean Distance-based Adaptive Topology into PSO,” 2023. [paper](https://www.sciencedirect.com/science/article/abs/pii/S2210650222001882) [code](https://github.com/wuuu110/SpadePSO)
-- <span style="
-  background-color: #e0e0e0;
-  color: #333;
-  padding: 2px 6px;
-  border-radius: 4px;
-  font-size: 0.9em;
-  font-weight: 600;
-">Electronics</span> Z. Cao★, **X. Wu★**, C. Wu, S. Jiao, Y. Xiao, Y. Zhang, Y. Zhou, “KeypointNet: An Efficient Deep Learning Model with Multi-View Recognition Capability for Sitting Posture Recognition,” 2025. [paper](https://www.mdpi.com/2079-9292/14/4/718)
+
 - <span style="
   background-color: #e0e0e0;
   color: #333;
@@ -142,6 +120,16 @@ _Sep. 2016 – Jul. 2020_
   font-size: 0.9em;
   font-weight: 600;
 ">PR</span> Y. Xiao, D. Wang, R. Cao, **X. Wu†**, B. Li, Y. Zhou†, “GELD: A Unified Neural Model for Efficiently Solving Traveling Salesman Problems Across Different Scales,” 2026. [paper](https://arxiv.org/pdf/2506.06634) [code](https://github.com/xybFight/GELD)
+
+- <span style="
+  background-color: #e0e0e0;
+  color: #333;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-weight: 600;
+">Electronics</span> Z. Cao★, **X. Wu★**, C. Wu, S. Jiao, Y. Xiao, Y. Zhang, Y. Zhou, “KeypointNet: An Efficient Deep Learning Model with Multi-View Recognition Capability for Sitting Posture Recognition,” 2025. [paper](https://www.mdpi.com/2079-9292/14/4/718)
+
 - <span style="
   background-color: #e0e0e0;
   color: #333;
@@ -150,6 +138,29 @@ _Sep. 2016 – Jul. 2020_
   font-size: 0.9em;
   font-weight: 600;
 ">NEUNET</span> Y. Xiao, D. Wang, **X. Wu†**, Y. Wu, B. Li, W. Du, L. Wang, Y. Zhou†, “Improving Generalization of Neural Vehicle Routing Problem Solvers Through theLens of Model Architecture,” 2025. [paper](https://www.sciencedirect.com/science/article/pii/S089360802500259X) [code](https://github.com/xybFight/VRP-Generalization)
+
+- <span style="
+  background-color: #e0e0e0;
+  color: #333;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-weight: 600;
+">TEVC</span> **X. Wu**, D. Wang, H. Chen, L. Yan, Y. Xiao, C. Miao, H. Ge, D. Xu, Y. Liang, K. Wang, C. Wu, Y. Zhou, “Neural Architecture Search for Text Classification with Limited Computing Resources using Efficient Cartesian Genetic Programming,” 2024. [paper](https://ieeexplore.ieee.org/abstract/document/10373942/) [code](https://github.com/wuuu110/ECGP)
+
+- <span style="
+  background-color: #e0e0e0;
+  color: #333;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-weight: 600;
+">SWEVO</span> **X. Wu★**, J. Han★, D. Wang, P. Gao, Q. Cui, L. Chen, Y. Liang, H. Huang, H. P. Lee, C. Miao, Y. Zhou, C. Wu, “Incorporating Surprisingly Popular Algorithm and Euclidean Distance-based Adaptive Topology into PSO,” 2023. [paper](https://www.sciencedirect.com/science/article/abs/pii/S2210650222001882) [code](https://github.com/wuuu110/SpadePSO)
+
+
+
+
+
 
 
 ## Pre-prints
