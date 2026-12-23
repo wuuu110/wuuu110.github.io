@@ -50,7 +50,14 @@ _Sep. 2016 – Jul. 2020_
   border-radius: 4px;
   font-size: 0.9em;
   font-weight: 600;
-">AAAI 2027</span> **X.Wu**, J. Chen, Y. Li, L. Wen, C. Wu, Y. Li, Y. Xiao, C. Miao, Y. Zhou, D. Wang, “WeCon: An Efficient Weight-Conditioned Neural Solver for Multi-Objective Combinatorial Optimization Problems.” [paper](https://arxiv.org/abs/2605.22876) [code](https://github.com/wuuu110/WeCon)
+">AAAI 2027</span> <span style="
+  background-color: #ffe4e4;
+  color: #c62828;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-weight: 700;
+">Oral</span>  **X.Wu**, J. Chen, Y. Li, L. Wen, C. Wu, Y. Li, Y. Xiao, C. Miao, Y. Zhou, D. Wang, “WeCon: An Efficient Weight-Conditioned Neural Solver for Multi-Objective Combinatorial Optimization Problems.” [paper](https://arxiv.org/abs/2605.22876) [code](https://github.com/wuuu110/WeCon)
 
 
 - <span style="
